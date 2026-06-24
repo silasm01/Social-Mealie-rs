@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Extractor - TikTok & Instagram</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" href="/static/css/index.css">
+
+  <script src="https://unpkg.com/htmx.org@1.9.12"></script>
+  <script src="https://unpkg.com/htmx-ext-sse@2.2.1/sse.js"></script>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+  <!-- <script src="/static/js/index.js"></script> -->
+  <script src="/static/js/script.js"></script>
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="header">Recipe Extractor</div>
+
+    <div class="user">
+      <span class="material-symbols-outlined">account_circle</span>
+      <div class="name">{{user_name}}</div>
+    </div>
+  </div>
+
+  <div class="centering top-margin">
+    <div class="main-container">
+
+      <div class="control-container">
+        <div class="control-header">Video URL</div>
+        <div class="input-container">
+          <input type="text" class="video-input" placeholder="Paste TikTok or Instagram Reels URL here...">
+          <button class="input-button button">Add Video</button>
+        </div>
+        <div class="info-container">
+          <strong>Supported Platforms</strong>
+          <ul>
+            <li>TikTok cooking videos</li>
+            <li>Instagram Reels</li>
+          </ul>
+          <p>Add multiple videos to process them simultaneously. Click on each video card to
+            expand and view progress.</p>
+        </div>
+      </div>
+
+      <div class="video-container">
+        <div class="video-header">Processing Queue</div>
+        <div class="no-video" style="display: flex;">
+          <div class="empty-icon">&#9711;</div>
+          <div class="empty-message">No videos in queue. Add a video URL above to get started.</div>
+        </div>
+
+        <!-- <div class="video-item">
+            <div class="video-item-header">
+              <div class="video-item-header-title">instagram.com/reel/DVY80PpgsRQ/</div>
+              <div class="video-item-header-status">COMPLETE</div>
+            </div>
+            <div class="video-item-progress">
+              <div class="video-status">Recipe generated successfully!</div>
+              <ul class="video-progress">
+                <li>Analyzed 29/33 frames</li>
+                <li>Analyzed 30/33 frames</li>
+                <li>Analyzed 31/33 frames</li>
+                <li>Analyzed 32/33 frames</li>
+                <li>Analyzed 33/33 frames</li>
+                <li>Generating final recipe...</li>
+                <li>Uploading recipe to Mealie at http://localhost:9000...</li>
+              </ul>
+            </div>
+
+          </div>
+          <div class="video-item">
+            <div class="video-item-header">
+              <div class="video-item-header-title">instagram.com/reel/DVY80PpgsRQ/</div>
+              <div class="video-item-header-status">COMPLETE</div>
+            </div>
+            <div class="video-item-progress">
+              <div class="video-status">Recipe generated successfully!</div>
+              <ul class="video-progress">
+                <li>Analyzed 29/33 frames</li>
+                <li>Analyzed 29/33 frames</li>
+                <li>Analyzed 29/33 frames</li>
+                <li>Analyzed 29/33 frames</li>
+                <li>Analyzed 29/33 frames</li>
+                <li>Analyzed 29/33 frames</li>
+                <li>Analyzed 30/33 frames</li>
+                <li>Analyzed 31/33 frames</li>
+                <li>Analyzed 32/33 frames</li>
+                <li>Analyzed 33/33 frames</li>
+                <li>Generating final recipe...</li>
+                <li>Uploading recipe to Mealie at http://localhost:9000...</li>
+              </ul>
+            </div>
+
+          </div> -->
+      </div>
+
+    </div>
+  </div>
+</body>
+
+</html>

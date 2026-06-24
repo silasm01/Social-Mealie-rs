@@ -1,0 +1,42 @@
+[package]
+name = "social-mealie-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = { version = "0.8.9", features = ["macros"] }
+tokio = {version = "1.52.3", features = ["full"]}
+tracing = "0.1.44"
+tracing-subscriber = "0.3.23"
+askama = "0.16.0"
+tower-http = { version = "0.6.11", features = ["fs"] }
+tower-sessions = "0.14"
+askama_axum = { git = "https://github.com/djc/askama" }
+serde = "1.0.0"
+sqlx = { version = "0.8", features = ["sqlite", "runtime-tokio-rustls"] }
+
+tower-sessions-sqlx-store = { version = "0.15", features = ["sqlite"] }
+
+argon2 = "0.5"
+rand = "0.8"
+password-hash = "0.5"
+
+async-openai = { version = "0.41.0", features = ["_api", "response-types", "audio", "chat-completion", "chat-completion-types"] }
+
+base64 = "0.22.1"
+
+reqwest = { version = "0.12", features = ["json", "multipart"] }
+
+serde_json = "1.0"
+
+regex = "1.0"
+
+image = "0.25"
+imageproc = "0.25"
+ab_glyph = "0.2"
+gemini-rust = "1.7.0"
+futures = "0.3.32"
+async-stream = "0.3.6"
+mime_guess = "2.0.5"
+tokio-util = "0.7.18"
+dotenvy = "0.15.7"

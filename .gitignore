@@ -1,0 +1,10 @@
+/target
+.env
+*.db
+Cargo.lock
+videos/*
+!videos/.gitkeep
+frames/*
+!frames/.gitkeep
+audio/*
+!audio/.gitkeep

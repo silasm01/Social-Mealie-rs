@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Extractor - TikTok & Instagram</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" href="/static/css/index.css">
+
+  <script src="https://unpkg.com/htmx.org@1.9.12"></script>
+  <script src="https://unpkg.com/htmx-ext-sse@2.2.1/sse.js"></script>
+
+  <script src="/static/js/index.js"></script>
+  <script src="/static/js/script.js"></script>
+</head>
+
+<body>
+  <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
+    <span id="themeIcon">☀</span>
+  </button>
+
+  <div class="user-info-corner">
+    <span style="background: rgba(255,255,255,0.2); padding: 6px 12px; border-radius: 6px; font-size: 14px;">
+      {{ user_name }}
+    </span>
+
+    <a href="/logout"
+      style="background: rgba(255,255,255,0.2); padding: 6px 12px; border-radius: 6px; font-size: 14px; text-decoration: none; color: inherit;">
+      Logout
+    </a>
+  </div>
+
+  <div class="header">
+    <h1>Recipe Extractor</h1>
+    <p>Extract recipes from TikTok and Instagram Reels using AI</p>
+  </div>
+
+  <div class="container">
+    <div class="control-panel">
+      <div class="input-section">
+        <label class="input-label">Video URL</label>
+        <form id="load-form">
+
+          <div class="input-group">
+            <input type="text" name="url" id="video-url" placeholder="Paste TikTok or Instagram Reels URL here..." />
+            <button id="load-btn" type="submit">Add Video</button>
+          </div>
+        </form>
+
+      </div>
+
+      <div class="info-box">
+        <strong>Supported Platforms</strong>
+        <ul>
+          <li>TikTok cooking videos</li>
+          <li>Instagram Reels</li>
+        </ul>
+        <p style="margin-top: 12px;">Add multiple videos to process them simultaneously. Click on each video card to
+          expand and view progress.</p>
+      </div>
+    </div>
+
+    <div class="videos-section">
+      <div class="section-header">
+        <span>Processing Queue</span>
+      </div>
+      <div class="videos-list" id="videosList">
+        <div class="empty-state">
+          <div class="empty-state-icon">□</div>
+          <p>No videos in queue. Add a video URL above to get started.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="videos-section">
+      <div class="section-header">
+        <span>Your Usage - Last 30 Days</span>
+      </div>
+      <div class="chart-container-user">
+        <canvas id="userDailyUsageChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- <div id="dampner" style="display: none;"></div>
+  <div id="modal" class="popup-container" style="display: block;">
+    <button class="exit-popup" , id="close_modal">&#10006</button>
+
+    <div id="step1" style="display: none;">
+      <div class="loader-div">
+        <span class="popup-loader"></span>
+        <div id="log">Not working</div>
+      </div>
+    </div>
+
+    <div id="step2" style="display:none;">
+      <h3>Edit your video</h3>
+      <div class="editor-window">
+        <div class="img-editor">
+          <img class="img" id="preview"></img>
+          <div class="slider-container">
+            <input type="range" min="1" max="60" value="1" class="slider" id="start-slider">
+            <input type="range" min="1" max="60" value="60" class="slider" id="end-slider">
+            <input type="range" min="1" max="60" value="30" class="slider" id="preview-slider" >
+
+          </div>
+        </div>
+        <div class="right-editor">
+          <div class="editor-settings">
+            <div>test</div>
+          </div>
+          <button id="continue-to-ai">Continue →</button>
+        </div>
+      </div>
+    </div>
+  </div> -->
+</body>
+
+</html>

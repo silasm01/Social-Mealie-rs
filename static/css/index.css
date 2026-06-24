@@ -1,0 +1,229 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+
+    /* border: 2px solid var(--border-primary); */
+    border-bottom: 1px solid var(--border-primary);
+    background: var(--bg-secondary);
+    height: 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: var(--shadow-sm);
+
+    /* border-radius: 0px 0px 15px 15px; */
+}
+
+.header {
+    margin: 20px;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    letter-spacing: -0.5px;
+
+    text-wrap: nowrap;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    margin: 20px;
+    gap: 10px;
+}
+
+.name {
+    color: var(--text-primary);
+}
+
+.centering {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.top-margin {
+    margin-top: 80px;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: calc(100% - 40px);
+    max-width: 900px;
+}
+
+.control-container {
+    justify-content: center;
+    /* width: 90%; */
+    /* width: calc(100% - 40px); */
+    /* max-width: 900px; */
+    height: auto;
+    background: var(--bg-secondary);
+    padding: 24px;
+    border-radius: 20px;
+    border: 1px solid var(--border-secondary);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.control-header {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    /* margin-bottom: 15px; */
+}
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    overflow: hidden;
+}
+
+input[type="text"] {
+    flex: 1;
+    background: var(--bg-secondary);
+    padding: 12px;
+    border: 1px solid var(--border-secondary);
+    border-radius: 8px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    /* min-width: 300px; */
+    flex-grow: 100000;
+}
+
+input[type="text"]::placeholder {
+    color: var(--text-muted);
+}
+
+.button {
+    background: var(--accent);
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 15px;
+    color: var(--text-primary);
+    font-size: 15px;
+    flex-grow: 1;
+}
+
+.info-container {
+    border: 1px solid var(--border-secondary);
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    font-size: 14px;
+    color: var(--text-tertiary);
+    line-height: 1.6;
+}
+
+.info-container ul {
+    list-style-position: inside;
+}
+
+.video-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.video-header {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.no-video {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.empty-icon {
+    font-size: 64px;
+    opacity: 0.5;
+}
+
+.empty-message {
+    opacity: 0.5;
+    font-size: 15px;
+}
+
+.video-item {
+    /* background: var(--bg-secondary);
+    border: 1px solid var(--border-secondary);
+    padding: 15px;
+    border-radius: 8px; */
+    display: flex;
+    flex-direction: column;
+}
+
+.video-item-header {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-secondary);
+    padding: 15px;
+    border-radius: 8px 8px 0px 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.video-item-header-title {
+    font-size: 14px;
+    overflow: hidden;
+    margin-right: 10px;
+
+    -webkit-mask-image: linear-gradient(to right, black 80%, transparent 100%);
+    mask-image: linear-gradient(to right, black 80%, transparent 100%);
+    width: 100%;
+}
+
+.video-item-header-status {
+    background: #d1fae5;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    color: #065f46;
+}
+
+.video-item-splitter {
+    border: 1px solid var(--border-secondary);
+}
+
+.video-item-progress {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-secondary);
+    border-top: 0;
+    padding: 15px;
+    border-radius: 0px 0px 8px 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.video-status {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.video-progress {
+    line-height: 1.5;
+    font-size: 13px;
+    color: var(--text-tertiary);
+    max-height: 192px;
+    overflow-y: auto;
+}
+
+.video-progress li {
+    list-style-position: inside;
+    padding: 4px;
+}
